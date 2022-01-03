@@ -42,7 +42,13 @@
 ~~~
 
 - **Branch 전략**
-
+    - `master`, `release`, `develop` 브랜치에서는 작업하지 않는다.
+    - develop 브랜치에서 각 담당별 `dev` 브랜치를 나눈다
+    - 각 담당별 `dev` 브랜치에서 feature A/B/C 등 `기능 단위`로 브랜치를 나누어 작업한다.
+    - feature 브랜치는 기능(이슈) 단위로 나눈다.
+        - ex) `feature/#(이슈번호)/login-ui`
+    - dev 브랜치에서 고쳐야 할 사항이 있다면 bugFix/#(이슈번호)/수정내용 브랜치를 생성한다.
+    - dev 브랜치에서 리팩토링을 한다면 refactor/#(이슈번호)/수정내용 브랜치를 생성한다.
 
 <br>
 
